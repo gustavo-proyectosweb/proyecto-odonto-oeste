@@ -1,0 +1,6 @@
+{
+  "name": "Odonto Oeste",
+  "description": "Centro odontológico integral en Zona Oeste (Hurlingham, González Catán) y Zapala. Atención sin dolor, implantes, ortodoncia, blanqueamiento y odontopediatría.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
