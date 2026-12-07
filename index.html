@@ -1,921 +1,769 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Odonto Oeste | Centro Odontológico Integral en Zona Oeste y Zapala</title>
-    <meta
-      name="description"
-      content="Sonrisas saludables y atención sin dolor en la zona oeste. Implantes, ortodoncia, blanqueamiento, odontopediatría y endodoncia en Hurlingham, González Catán y Zapala."
-    />
-    <meta
-      property="og:title"
-      content="Odonto Oeste | Centro Odontológico Integral"
-    />
-    <meta
-      property="og:description"
-      content="Atención odontológica sin dolor con especialistas y tecnología digital en Hurlingham, González Catán y Zapala."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#0077B6" />
 
-    <!-- Preconexión optimizada para Google Fonts (Radio Canada Big & Plus Jakarta Sans) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Radio+Canada+Big:wght@600;700&display=swap"
-      rel="stylesheet"
-    />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Odonto Oeste | Centro Odontológico Integral en Zona Oeste y Zapala</title>
+  <meta name="description"
+    content="Sonrisas saludables y atención sin dolor en la zona oeste. Implantes, ortodoncia, blanqueamiento, odontopediatría y endodoncia en Hurlingham, González Catán y Zapala." />
 
-    <!-- Hoja de estilos CSS3 pura -->
-    <link rel="stylesheet" href="/src/styles.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+  <!-- Etiqueta Canonical para evitar contenido duplicado en buscadores -->
+  <link rel="canonical" href="https://odontooeste.netlify.app/" />
 
-    <!-- ======================================================================
+  <meta property="og:title" content="Odonto Oeste | Centro Odontológico Integral" />
+  <meta property="og:description"
+    content="Atención odontológica sin dolor con especialistas y tecnología digital en Hurlingham, González Catán y Zapala." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0077B6" />
+
+  <!-- PRECARGA DE ALTA PRIORIDAD PARA EL LCP (Hero Image) -->
+  <link rel="preload" as="image" href="/src/assets/images/hero_odonto_clinic_1796591718809.webp" type="image/webp" />
+
+  <!-- Preconexión optimizada para Google Fonts (Radio Canada Big & Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Radio+Canada+Big:wght@600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Hoja de estilos CSS3 pura -->
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- ======================================================================
          1. HEADER STICKY (Contrato de 3 zonas: Marca · Navegación · CTA)
          ====================================================================== -->
-    <header class="site-header" id="site-header">
-      <div class="container header-inner">
-        <!-- Zona 1: Logo / Wordmark en una sola línea -->
-        <a href="#inicio" class="brand-mark" aria-label="Odonto Oeste - Ir al inicio">
-          <svg
-            class="brand-icon"
-            width="28"
-            height="28"
-            viewBox="0 0 32 32"
-            fill="none"
-            aria-hidden="true"
-          >
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- Zona 1: Logo / Wordmark en una sola línea -->
+      <a href="#inicio" class="brand-mark" aria-label="Odonto Oeste - Ir al inicio">
+        <svg class="brand-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path
+            d="M11.2 4.5C8.3 4.5 6 7 6 10.6C6 13.7 7.1 16.5 8.2 19.6C9.1 22.2 9.7 25.1 10.4 27.1C10.8 28.1 12.1 28.2 12.6 27.2C13.6 25.2 14.6 22.1 16 22.1C17.4 22.1 18.4 25.2 19.4 27.2C19.9 28.2 21.2 28.1 21.6 27.1C22.3 25.1 22.9 22.2 23.8 19.6C24.9 16.5 26 13.7 26 10.6C26 7 23.7 4.5 20.8 4.5C18.8 4.5 17.3 5.5 16 5.5C14.7 5.5 13.2 4.5 11.2 4.5Z"
+            stroke="#0077B6" stroke-width="2.2" stroke-linejoin="round" />
+          <path d="M11.5 10.2C12.7 11.1 14.3 11.5 16 11.5C17.7 11.5 19.3 11.1 20.5 10.2" stroke="#00B4D8"
+            stroke-width="2.2" stroke-linecap="round" />
+        </svg>
+        <span class="brand-name">Odonto Oeste</span>
+      </a>
+
+      <!-- Zona 2: Navegación principal desktop -->
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#servicios" class="nav-link">Servicios</a></li>
+          <li><a href="#sedes" class="nav-link">Sedes</a></li>
+          <li><a href="#equipo" class="nav-link">Equipo</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Zona 3: CTA principal + Toggle móvil -->
+      <div class="header-actions">
+        <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n%20odontol%C3%B3gica."
+          target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm header-cta">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path
-              d="M11.2 4.5C8.3 4.5 6 7 6 10.6C6 13.7 7.1 16.5 8.2 19.6C9.1 22.2 9.7 25.1 10.4 27.1C10.8 28.1 12.1 28.2 12.6 27.2C13.6 25.2 14.6 22.1 16 22.1C17.4 22.1 18.4 25.2 19.4 27.2C19.9 28.2 21.2 28.1 21.6 27.1C22.3 25.1 22.9 22.2 23.8 19.6C24.9 16.5 26 13.7 26 10.6C26 7 23.7 4.5 20.8 4.5C18.8 4.5 17.3 5.5 16 5.5C14.7 5.5 13.2 4.5 11.2 4.5Z"
-              stroke="#0077B6"
-              stroke-width="2.2"
-              stroke-linejoin="round"
-            />
-            <path
-              d="M11.5 10.2C12.7 11.1 14.3 11.5 16 11.5C17.7 11.5 19.3 11.1 20.5 10.2"
-              stroke="#00B4D8"
-              stroke-width="2.2"
-              stroke-linecap="round"
-            />
+              d="M20.5 11.5C20.5 16.47 16.47 20.5 11.5 20.5C9.88 20.5 8.36 20.07 7.05 19.32L3.5 20.5L4.7 17.07C3.83 15.71 3.33 14.1 3.33 12.37C3.33 7.4 7.36 3.37 12.33 3.37C17.02 3.37 20.5 6.96 20.5 11.5Z"
+              stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
           </svg>
-          <span class="brand-name">Odonto Oeste</span>
+          <span>Agendar Turno</span>
         </a>
 
-        <!-- Zona 2: Navegación principal desktop -->
-        <nav class="main-nav" aria-label="Navegación principal">
-          <ul class="nav-list">
-            <li><a href="#servicios" class="nav-link">Servicios</a></li>
-            <li><a href="#sedes" class="nav-link">Sedes</a></li>
-            <li><a href="#equipo" class="nav-link">Equipo</a></li>
-            <li><a href="#contacto" class="nav-link">Contacto</a></li>
-          </ul>
-        </nav>
-
-        <!-- Zona 3: CTA principal + Toggle móvil -->
-        <div class="header-actions">
-          <a
-            href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n%20odontol%C3%B3gica."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-whatsapp btn-sm header-cta"
-          >
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path
-                d="M20.5 11.5C20.5 16.47 16.47 20.5 11.5 20.5C9.88 20.5 8.36 20.07 7.05 19.32L3.5 20.5L4.7 17.07C3.83 15.71 3.33 14.1 3.33 12.37C3.33 7.4 7.36 3.37 12.33 3.37C17.02 3.37 20.5 6.96 20.5 11.5Z"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linejoin="round"
-              />
-            </svg>
-            <span>Agendar Turno</span>
-          </a>
-
-          <button
-            type="button"
-            class="menu-toggle"
-            id="menu-toggle"
-            aria-expanded="false"
-            aria-controls="mobile-nav"
-            aria-label="Abrir menú de navegación"
-          >
-            <span class="menu-toggle-bar"></span>
-            <span class="menu-toggle-bar"></span>
-            <span class="menu-toggle-bar"></span>
-          </button>
-        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav"
+          aria-label="Abrir menú de navegación">
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
       </div>
+    </div>
 
-      <!-- Menú desplegable para dispositivos móviles -->
-      <div class="mobile-nav" id="mobile-nav" hidden>
-        <div class="container mobile-nav-inner">
-          <ul class="mobile-nav-list">
-            <li><a href="#servicios" class="mobile-nav-link">Servicios</a></li>
-            <li><a href="#sedes" class="mobile-nav-link">Sedes</a></li>
-            <li><a href="#equipo" class="mobile-nav-link">Equipo Médico</a></li>
-            <li><a href="#contacto" class="mobile-nav-link">Contacto</a></li>
-          </ul>
-          <a
-            href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-whatsapp mobile-nav-cta"
-          >
-            Agendar Evaluación por WhatsApp
-          </a>
-        </div>
+    <!-- Menú desplegable para dispositivos móviles -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <ul class="mobile-nav-list">
+          <li><a href="#servicios" class="mobile-nav-link">Servicios</a></li>
+          <li><a href="#sedes" class="mobile-nav-link">Sedes</a></li>
+          <li><a href="#equipo" class="mobile-nav-link">Equipo Médico</a></li>
+          <li><a href="#contacto" class="mobile-nav-link">Contacto</a></li>
+        </ul>
+        <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n."
+          target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp mobile-nav-cta">
+          Agendar Evaluación por WhatsApp
+        </a>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <main id="contenido-principal">
-      <!-- ====================================================================
+  <main id="contenido-principal">
+    <!-- ====================================================================
            2. SECCIÓN HERO (Propuesta de valor de alto impacto + CTAs)
            ==================================================================== -->
-      <section class="hero" id="inicio" aria-labelledby="hero-title">
-        <div class="hero-media" aria-hidden="true">
-          <img
-            src="/src/assets/images/hero_odonto_clinic_1796591718809.jpg"
-            alt="Consultorio moderno de Odonto Oeste con atención cálida y tecnología digital"
-            class="hero-image"
-            loading="eager"
-            decoding="sync"
-            referrerpolicy="no-referrer"
-          />
-          <div class="hero-scrim"></div>
-        </div>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="/src/assets/images/hero_odonto_clinic_1796591718809.webp"
+          alt="Consultorio moderno de Odonto Oeste con atención cálida y tecnología digital" class="hero-image"
+          loading="eager" decoding="sync" referrerpolicy="no-referrer" />
+        <div class="hero-scrim"></div>
+      </div>
 
-        <div class="container hero-content">
-          <div class="hero-copy">
-            <p class="hero-kicker">
-              Hurlingham <span aria-hidden="true">·</span> González Catán <span aria-hidden="true">·</span> Zapala
-            </p>
-            <h1 id="hero-title" class="hero-title">
-              Sonrisas saludables y atención sin dolor en la zona oeste
-            </h1>
-            <p class="hero-subtitle">
-              Combinamos diagnóstico digital de precisión, especialistas en cada área clínica y un trato cercano pensado para que vengas tranquilo desde la primera consulta.
-            </p>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="hero-kicker">
+            Hurlingham <span aria-hidden="true">·</span> González Catán <span aria-hidden="true">·</span> Zapala
+          </p>
+          <h1 id="hero-title" class="hero-title">
+            Sonrisas saludables y atención sin dolor en la zona oeste
+          </h1>
+          <p class="hero-subtitle">
+            Combinamos diagnóstico digital de precisión, especialistas en cada área clínica y un trato cercano pensado
+            para que vengas tranquilo desde la primera consulta.
+          </p>
 
-            <div class="hero-actions">
-              <a
-                href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quisiera%20agendar%20una%20evaluaci%C3%B3n%20odontol%C3%B3gica."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-whatsapp btn-lg"
-              >
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path
-                    d="M20.5 11.5C20.5 16.47 16.47 20.5 11.5 20.5C9.88 20.5 8.36 20.07 7.05 19.32L3.5 20.5L4.7 17.07C3.83 15.71 3.33 14.1 3.33 12.37C3.33 7.4 7.36 3.37 12.33 3.37C17.02 3.37 20.5 6.96 20.5 11.5Z"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-                <span>Agendar Evaluación por WhatsApp</span>
-              </a>
+          <div class="hero-actions">
+            <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quisiera%20agendar%20una%20evaluaci%C3%B3n%20odontol%C3%B3gica."
+              target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M20.5 11.5C20.5 16.47 16.47 20.5 11.5 20.5C9.88 20.5 8.36 20.07 7.05 19.32L3.5 20.5L4.7 17.07C3.83 15.71 3.33 14.1 3.33 12.37C3.33 7.4 7.36 3.37 12.33 3.37C17.02 3.37 20.5 6.96 20.5 11.5Z"
+                  stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+              </svg>
+              <span>Agendar Evaluación por WhatsApp</span>
+            </a>
 
-              <a href="#servicios" class="btn btn-primary btn-lg">
-                <span>Ver Tratamientos</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Franja de respaldo clínico en texto limpio sin pills -->
-          <div class="hero-proof" aria-label="Diferenciales de atención">
-            <div class="proof-item">
-              <span class="proof-value">3 Sedes</span>
-              <span class="proof-label">Hurlingham, González Catán y Zapala</span>
-            </div>
-            <div class="proof-item">
-              <span class="proof-value">8 Especialidades</span>
-              <span class="proof-label">Equipo multidisciplinario en un solo lugar</span>
-            </div>
-            <div class="proof-item">
-              <span class="proof-value">Atención Sin Dolor</span>
-              <span class="proof-label">Protocolos mínimamente invasivos</span>
-            </div>
-            <div class="proof-item">
-              <span class="proof-value">Turnos Rápidos</span>
-              <span class="proof-label">Coordinación directa por WhatsApp</span>
-            </div>
+            <a href="#servicios" class="btn btn-primary btn-lg">
+              <span>Ver Tratamientos</span>
+            </a>
           </div>
         </div>
-      </section>
 
-      <!-- ====================================================================
+        <!-- Franja de respaldo clínico en texto limpio sin pills -->
+        <div class="hero-proof" aria-label="Diferenciales de atención">
+          <div class="proof-item">
+            <span class="proof-value">3 Sedes</span>
+            <span class="proof-label">Hurlingham, González Catán y Zapala</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">8 Especialidades</span>
+            <span class="proof-label">Equipo multidisciplinario en un solo lugar</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">Atención Sin Dolor</span>
+            <span class="proof-label">Protocolos mínimamente invasivos</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">Turnos Rápidos</span>
+            <span class="proof-label">Coordinación directa por WhatsApp</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
            3. GRILLA DE SERVICIOS ODONTOLÓGICOS (8 Especialidades)
            ==================================================================== -->
-      <section class="section services-section" id="servicios" aria-labelledby="servicios-title">
-        <div class="container">
-          <div class="section-header-row">
-            <div class="section-header">
-              <p class="section-kicker">Especialidades Clínicas</p>
-              <h2 id="servicios-title" class="section-title">
-                Tratamientos integrales para cada etapa de tu salud bucal
-              </h2>
-              <p class="section-lead">
-                Cada plan comienza con una evaluación clínica transparente, explicación clara de opciones y tiempos reales de tratamiento.
-              </p>
-            </div>
-
-            <!-- Controles interactivos de filtrado (JavaScript vainilla) -->
-            <div class="filter-bar" role="tablist" aria-label="Filtrar tratamientos por área">
-              <button
-                type="button"
-                class="filter-btn is-active"
-                role="tab"
-                aria-selected="true"
-                data-filter="all"
-              >
-                Todos (8)
-              </button>
-              <button
-                type="button"
-                class="filter-btn"
-                role="tab"
-                aria-selected="false"
-                data-filter="estetica"
-              >
-                Estética e Implantes
-              </button>
-              <button
-                type="button"
-                class="filter-btn"
-                role="tab"
-                aria-selected="false"
-                data-filter="ortodoncia"
-              >
-                Ortodoncia y Niños
-              </button>
-              <button
-                type="button"
-                class="filter-btn"
-                role="tab"
-                aria-selected="false"
-                data-filter="clinica"
-              >
-                Clínica y Endodoncia
-              </button>
-            </div>
+    <section class="section services-section" id="servicios" aria-labelledby="servicios-title">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <p class="section-kicker">Especialidades Clínicas</p>
+            <h2 id="servicios-title" class="section-title">
+              Tratamientos integrales para cada etapa de tu salud bucal
+            </h2>
+            <p class="section-lead">
+              Cada plan comienza con una evaluación clínica transparente, explicación clara de opciones y tiempos reales
+              de tratamiento.
+            </p>
           </div>
 
-          <div class="services-grid" id="services-grid">
-            <!-- 01. Blanqueamiento dental -->
-            <article class="service-card" data-category="estetica">
-              <div class="service-top">
-                <span class="service-number">01</span>
-                <div class="service-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <path d="M12 3L14.2 8.8L20 11L14.2 13.2L12 19L9.8 13.2L4 11L9.8 8.8L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-                  </svg>
-                </div>
-              </div>
-              <h3 class="service-title">Blanqueamiento dental</h3>
-              <p class="service-desc">
-                Aclaramiento seguro en consultorio con protección gingival y control de sensibilidad para resultados naturales desde la primera sesión.
-              </p>
-              <a
-                href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Blanqueamiento%20dental."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="service-link"
-              >
-                Consultar turno <span aria-hidden="true">→</span>
-              </a>
-            </article>
-
-            <!-- 02. Implantes -->
-            <article class="service-card" data-category="estetica">
-              <div class="service-top">
-                <span class="service-number">02</span>
-                <div class="service-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <path d="M8 4H16L15 10H9L8 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-                    <path d="M10 10V20M14 10V20M9 13H15M9.5 16.5H14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-                  </svg>
-                </div>
-              </div>
-              <h3 class="service-title">Implantes</h3>
-              <p class="service-desc">
-                Reposición fija de piezas dentales con titanio biocompatible y planificación guiada para recuperar masticación firme y estética.
-              </p>
-              <a
-                href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Implantes%20dentales."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="service-link"
-              >
-                Consultar turno <span aria-hidden="true">→</span>
-              </a>
-            </article>
-
-            <!-- 03. Ortodoncia -->
-            <article class="service-card" data-category="ortodoncia">
-              <div class="service-top">
-                <span class="service-number">03</span>
-                <div class="service-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <rect x="4" y="8" width="5" height="8" rx="1.5" stroke="currentColor" stroke-width="1.8" />
-                    <rect x="10" y="7" width="4" height="10" rx="1.5" stroke="currentColor" stroke-width="1.8" />
-                    <rect x="15" y="8" width="5" height="8" rx="1.5" stroke="currentColor" stroke-width="1.8" />
-                    <path d="M2 12H22" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-                  </svg>
-                </div>
-              </div>
-              <h3 class="service-title">Ortodoncia</h3>
-              <p class="service-desc">
-                Alineación dental con brackets estéticos, metálicos o alineadores transparentes adaptados a adolescentes y adultos.
-              </p>
-              <a
-                href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Ortodoncia."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="service-link"
-              >
-                Consultar turno <span aria-hidden="true">→</span>
-              </a>
-            </article>
-
-            <!-- 04. Odontopediatría -->
-            <article class="service-card" data-category="ortodoncia">
-              <div class="service-top">
-                <span class="service-number">04</span>
-                <div class="service-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" />
-                    <path d="M9 10.5H9.01M15 10.5H15.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
-                    <path d="M9 14.5C9.8 15.8 10.9 16.3 12 16.3C13.1 16.3 14.2 15.8 15 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-                  </svg>
-                </div>
-              </div>
-              <h3 class="service-title">Odontopediatría</h3>
-              <p class="service-desc">
-                Atención paciente, lúdica y libre de miedo para niños y niñas, enfocada en prevención, selladores y control de crecimiento.
-              </p>
-              <a
-                href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Odontopediatr%C3%ADa."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="service-link"
-              >
-                Consultar turno <span aria-hidden="true">→</span>
-              </a>
-            </article>
-
-            <!-- 05. Ortopedia maxilar -->
-            <article class="service-card" data-category="ortodoncia">
-              <div class="service-top">
-                <span class="service-number">05</span>
-                <div class="service-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <path d="M5 14C5 9.5 8.1 6 12 6C15.9 6 19 9.5 19 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-                    <path d="M7 16C8.5 18 10.2 18.5 12 18.5C13.8 18.5 15.5 18 17 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-                    <path d="M12 6V10M8 9L10.5 11.5M16 9L13.5 11.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-                  </svg>
-                </div>
-              </div>
-              <h3 class="service-title">Ortopedia maxilar</h3>
-              <p class="service-desc">
-                Guía temprana del desarrollo óseo facial en etapa infantil para corregir mordidas cruzadas, falta de espacio y hábitos orales.
-              </p>
-              <a
-                href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Ortopedia%20maxilar."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="service-link"
-              >
-                Consultar turno <span aria-hidden="true">→</span>
-              </a>
-            </article>
-
-            <!-- 06. Endodoncia -->
-            <article class="service-card" data-category="clinica">
-              <div class="service-top">
-                <span class="service-number">06</span>
-                <div class="service-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <path d="M8.5 4.5C6.5 4.5 5 6.4 5 9C5 13 7.5 15.5 8.5 20C9 21 10.2 21 10.5 19.5C11 17 11.5 15.5 12 15.5C12.5 15.5 13 17 13.5 19.5C13.8 21 15 21 15.5 20C16.5 15.5 19 13 19 9C19 6.4 17.5 4.5 15.5 4.5C14 4.5 13 5.3 12 5.3C11 5.3 10 4.5 8.5 4.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-                  </svg>
-                </div>
-              </div>
-              <h3 class="service-title">Endodoncia</h3>
-              <p class="service-desc">
-                Tratamientos de conducto mecanizados bajo anestesia local efectiva para aliviar el dolor agudo y conservar tu pieza natural.
-              </p>
-              <a
-                href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Endodoncia."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="service-link"
-              >
-                Consultar turno <span aria-hidden="true">→</span>
-              </a>
-            </article>
-
-            <!-- 07. Periodoncia -->
-            <article class="service-card" data-category="clinica">
-              <div class="service-top">
-                <span class="service-number">07</span>
-                <div class="service-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <path d="M4 13C6.5 10.5 9.5 10.5 12 13C14.5 10.5 17.5 10.5 20 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-                    <path d="M7.5 11.5V6.5C7.5 5.4 8.4 4.5 9.5 4.5H14.5C15.6 4.5 16.5 5.4 16.5 6.5V11.5" stroke="currentColor" stroke-width="1.8" />
-                    <path d="M6 17.5H18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-                  </svg>
-                </div>
-              </div>
-              <h3 class="service-title">Periodoncia</h3>
-              <p class="service-desc">
-                Diagnóstico y tratamiento de encías inflamadas, sangrado y soporte óseo mediante limpiezas ultrasónicas de alta precisión.
-              </p>
-              <a
-                href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Periodoncia."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="service-link"
-              >
-                Consultar turno <span aria-hidden="true">→</span>
-              </a>
-            </article>
-
-            <!-- 08. Restauraciones -->
-            <article class="service-card" data-category="estetica clinica">
-              <div class="service-top">
-                <span class="service-number">08</span>
-                <div class="service-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                    <path d="M12 3L19 7V13C19 17.2 15.8 20.3 12 21.5C8.2 20.3 5 17.2 5 13V7L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-                    <path d="M9.5 12.2L11.2 14L15 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </div>
-              </div>
-              <h3 class="service-title">Restauraciones</h3>
-              <p class="service-desc">
-                Reconstrucciones estéticas con resinas de última generación e incrustaciones que devuelven anatomía y color idénticos al diente.
-              </p>
-              <a
-                href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Restauraciones."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="service-link"
-              >
-                Consultar turno <span aria-hidden="true">→</span>
-              </a>
-            </article>
+          <!-- Controles interactivos de filtrado (JavaScript vainilla) -->
+          <div class="filter-bar" role="tablist" aria-label="Filtrar tratamientos por área">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">
+              Todos (8)
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="estetica">
+              Estética e Implantes
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ortodoncia">
+              Ortodoncia y Niños
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="clinica">
+              Clínica y Endodoncia
+            </button>
           </div>
         </div>
-      </section>
 
-      <!-- ====================================================================
+        <div class="services-grid" id="services-grid">
+          <!-- 01. Blanqueamiento dental -->
+          <article class="service-card" data-category="estetica">
+            <div class="service-top">
+              <span class="service-number">01</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3L14.2 8.8L20 11L14.2 13.2L12 19L9.8 13.2L4 11L9.8 8.8L12 3Z" stroke="currentColor"
+                    stroke-width="1.8" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Blanqueamiento dental</h3>
+            <p class="service-desc">
+              Aclaramiento seguro en consultorio con protección gingival y control de sensibilidad para resultados
+              naturales desde la primera sesión.
+            </p>
+            <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Blanqueamiento%20dental."
+              target="_blank" rel="noopener noreferrer" class="service-link">
+              Consultar turno <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 02. Implantes -->
+          <article class="service-card" data-category="estetica">
+            <div class="service-top">
+              <span class="service-number">02</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M8 4H16L15 10H9L8 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  <path d="M10 10V20M14 10V20M9 13H15M9.5 16.5H14.5" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Implantes</h3>
+            <p class="service-desc">
+              Reposición fija de piezas dentales con titanio biocompatible y planificación guiada para recuperar
+              masticación firme y estética.
+            </p>
+            <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Implantes%20dentales."
+              target="_blank" rel="noopener noreferrer" class="service-link">
+              Consultar turno <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 03. Ortodoncia -->
+          <article class="service-card" data-category="ortodoncia">
+            <div class="service-top">
+              <span class="service-number">03</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="8" width="5" height="8" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+                  <rect x="10" y="7" width="4" height="10" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+                  <rect x="15" y="8" width="5" height="8" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M2 12H22" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Ortodoncia</h3>
+            <p class="service-desc">
+              Alineación dental con brackets estéticos, metálicos o alineadores transparentes adaptados a adolescentes y
+              adultos.
+            </p>
+            <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Ortodoncia."
+              target="_blank" rel="noopener noreferrer" class="service-link">
+              Consultar turno <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 04. Odontopediatría -->
+          <article class="service-card" data-category="ortodoncia">
+            <div class="service-top">
+              <span class="service-number">04</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M9 10.5H9.01M15 10.5H15.01" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" />
+                  <path d="M9 14.5C9.8 15.8 10.9 16.3 12 16.3C13.1 16.3 14.2 15.8 15 14.5" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Odontopediatría</h3>
+            <p class="service-desc">
+              Atención paciente, lúdica y libre de miedo para niños y niñas, enfocada en prevención, selladores y
+              control de crecimiento.
+            </p>
+            <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Odontopediatr%C3%ADa."
+              target="_blank" rel="noopener noreferrer" class="service-link">
+              Consultar turno <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 05. Ortopedia maxilar -->
+          <article class="service-card" data-category="ortodoncia">
+            <div class="service-top">
+              <span class="service-number">05</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M5 14C5 9.5 8.1 6 12 6C15.9 6 19 9.5 19 14" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" />
+                  <path d="M7 16C8.5 18 10.2 18.5 12 18.5C13.8 18.5 15.5 18 17 16" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round" />
+                  <path d="M12 6V10M8 9L10.5 11.5M16 9L13.5 11.5" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Ortopedia maxilar</h3>
+            <p class="service-desc">
+              Guía temprana del desarrollo óseo facial en etapa infantil para corregir mordidas cruzadas, falta de
+              espacio y hábitos orales.
+            </p>
+            <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Ortopedia%20maxilar."
+              target="_blank" rel="noopener noreferrer" class="service-link">
+              Consultar turno <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 06. Endodoncia -->
+          <article class="service-card" data-category="clinica">
+            <div class="service-top">
+              <span class="service-number">06</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M8.5 4.5C6.5 4.5 5 6.4 5 9C5 13 7.5 15.5 8.5 20C9 21 10.2 21 10.5 19.5C11 17 11.5 15.5 12 15.5C12.5 15.5 13 17 13.5 19.5C13.8 21 15 21 15.5 20C16.5 15.5 19 13 19 9C19 6.4 17.5 4.5 15.5 4.5C14 4.5 13 5.3 12 5.3C11 5.3 10 4.5 8.5 4.5Z"
+                    stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Endodoncia</h3>
+            <p class="service-desc">
+              Tratamientos de conducto mecanizados bajo anestesia local efectiva para aliviar el dolor agudo y conservar
+              tu pieza natural.
+            </p>
+            <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Endodoncia."
+              target="_blank" rel="noopener noreferrer" class="service-link">
+              Consultar turno <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 07. Periodoncia -->
+          <article class="service-card" data-category="clinica">
+            <div class="service-top">
+              <span class="service-number">07</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 13C6.5 10.5 9.5 10.5 12 13C14.5 10.5 17.5 10.5 20 13" stroke="currentColor"
+                    stroke-width="1.8" stroke-linecap="round" />
+                  <path d="M7.5 11.5V6.5C7.5 5.4 8.4 4.5 9.5 4.5H14.5C15.6 4.5 16.5 5.4 16.5 6.5V11.5"
+                    stroke="currentColor" stroke-width="1.8" />
+                  <path d="M6 17.5H18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Periodoncia</h3>
+            <p class="service-desc">
+              Diagnóstico y tratamiento de encías inflamadas, sangrado y soporte óseo mediante limpiezas ultrasónicas de
+              alta precisión.
+            </p>
+            <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Periodoncia."
+              target="_blank" rel="noopener noreferrer" class="service-link">
+              Consultar turno <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 08. Restauraciones -->
+          <article class="service-card" data-category="estetica clinica">
+            <div class="service-top">
+              <span class="service-number">08</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3L19 7V13C19 17.2 15.8 20.3 12 21.5C8.2 20.3 5 17.2 5 13V7L12 3Z" stroke="currentColor"
+                    stroke-width="1.8" stroke-linejoin="round" />
+                  <path d="M9.5 12.2L11.2 14L15 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Restauraciones</h3>
+            <p class="service-desc">
+              Reconstrucciones estéticas con resinas de última generación e incrustaciones que devuelven anatomía y
+              color idénticos al diente.
+            </p>
+            <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20consultar%20por%20Restauraciones."
+              target="_blank" rel="noopener noreferrer" class="service-link">
+              Consultar turno <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
            4. SECCIÓN DE EQUIPO MÉDICO (Profesionales)
            ==================================================================== -->
-      <section class="section team-section" id="equipo" aria-labelledby="equipo-title">
-        <div class="container">
-          <div class="section-header section-header-centered">
-            <p class="section-kicker">Dirección Clínica</p>
-            <h2 id="equipo-title" class="section-title">
-              Profesionales dedicados a tu tranquilidad
-            </h2>
-            <p class="section-lead">
-              Atención personalizada realizada directamente por especialistas con formación continua y trato humano.
-            </p>
-          </div>
-
-          <div class="team-grid">
-            <!-- Dr. Andrés Bonaro -->
-            <article class="team-card">
-              <div class="team-avatar-wrap">
-                <div class="team-avatar-fallback" aria-hidden="true">AB</div>
-                <img
-                  src="/src/assets/images/dr_andres_bonaro_1796591718653.jpg"
-                  alt="Dr. Andrés Bonaro, especialista en Implantología y Rehabilitación Oral en Odonto Oeste"
-                  class="team-avatar"
-                  loading="lazy"
-                  referrerpolicy="no-referrer"
-                />
-              </div>
-              <div class="team-info">
-                <h3 class="team-name">Dr. Andrés Bonaro</h3>
-                <p class="team-role">
-                  Implantología Oral <span aria-hidden="true">·</span> Rehabilitación y Endodoncia
-                </p>
-                <p class="team-bio">
-                  Especialista en cirugía guiada, implantes dentales y rehabilitación funcional sin dolor. Coordina los casos complejos de alta precisión en Zona Oeste.
-                </p>
-                <a
-                  href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20con%20el%20Dr.%20Andr%C3%A9s%20Bonaro."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="team-cta"
-                >
-                  Solicitar evaluación con el Dr. Bonaro <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </article>
-
-            <!-- Dra. Andrea Marquina -->
-            <article class="team-card">
-              <div class="team-avatar-wrap">
-                <div class="team-avatar-fallback" aria-hidden="true">AM</div>
-                <img
-                  src="/src/assets/images/dra_andrea_marquina_1796591719136.jpg"
-                  alt="Dra. Andrea Marquina, especialista en Ortodoncia, Ortopedia Maxilar y Odontopediatría"
-                  class="team-avatar"
-                  loading="lazy"
-                  referrerpolicy="no-referrer"
-                />
-              </div>
-              <div class="team-info">
-                <h3 class="team-name">Dra. Andrea Marquina</h3>
-                <p class="team-role">
-                  Ortodoncia <span aria-hidden="true">·</span> Ortopedia Maxilar <span aria-hidden="true">·</span> Odontopediatría
-                </p>
-                <p class="team-bio">
-                  Dedicada al diseño de sonrisas armónicas y acompañamiento integral de niños, adolescentes y adultos con foco en estética dental y prevención.
-                </p>
-                <a
-                  href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20con%20la%20Dra.%20Andrea%20Marquina."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="team-cta"
-                >
-                  Solicitar evaluación con la Dra. Marquina <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ====================================================================
-           5. SECCIÓN DE SEDES / LOCALES MULTISEDE
-           ==================================================================== -->
-      <section class="section branches-section" id="sedes" aria-labelledby="sedes-title">
-        <div class="container">
-          <div class="section-header">
-            <p class="section-kicker">Nuestras Sedes</p>
-            <h2 id="sedes-title" class="section-title">
-              Tres consultorios equipados cerca tuyo
-            </h2>
-            <p class="section-lead">
-              Elegí la sucursal más cómoda para tu atención, consultá los horarios vigentes y abrí la ubicación exacta en Google Maps.
-            </p>
-          </div>
-
-          <div class="branches-grid">
-            <!-- Sede 1: Hurlingham -->
-            <article class="branch-card">
-              <div class="branch-header">
-                <p class="branch-region">Zona Oeste · Buenos Aires</p>
-                <h3 class="branch-name">Sede Hurlingham</h3>
-              </div>
-
-              <dl class="branch-details">
-                <div class="branch-row">
-                  <dt>Dirección</dt>
-                  <dd>Av. Gobernador Vergara 2450, Hurlingham</dd>
-                </div>
-                <div class="branch-row">
-                  <dt>Horarios</dt>
-                  <dd class="tabular-nums">
-                    Lun a Vie: 09:00 a 19:30 hs<br />
-                    Sábados: 09:00 a 13:00 hs
-                  </dd>
-                </div>
-                <div class="branch-row">
-                  <dt>WhatsApp Sede</dt>
-                  <dd class="tabular-nums">+54 9 11 0000-0001</dd>
-                </div>
-              </dl>
-
-              <div class="branch-actions">
-                <a
-                  href="https://www.google.com/maps/search/?api=1&query=Av.+Gobernador+Vergara+2450,+Hurlingham,+Buenos+Aires"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-outline-primary"
-                >
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path
-                      d="M12 21C15.5 17.4 19 14.18 19 10.2C19 6.22 15.87 3 12 3C8.13 3 5 6.22 5 10.2C5 14.18 8.5 17.4 12 21Z"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                    />
-                    <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8" />
-                  </svg>
-                  <span>Abrir en Google Maps</span>
-                </a>
-
-                <a
-                  href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20turno%20en%20la%20Sede%20Hurlingham."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-whatsapp"
-                >
-                  <span>Agendar en Hurlingham</span>
-                </a>
-              </div>
-            </article>
-
-            <!-- Sede 2: González Catán -->
-            <article class="branch-card">
-              <div class="branch-header">
-                <p class="branch-region">Zona Oeste · Buenos Aires</p>
-                <h3 class="branch-name">Sede González Catán</h3>
-              </div>
-
-              <dl class="branch-details">
-                <div class="branch-row">
-                  <dt>Dirección</dt>
-                  <dd>Av. Brig. Gral. J. M. de Rosas 14820, González Catán</dd>
-                </div>
-                <div class="branch-row">
-                  <dt>Horarios</dt>
-                  <dd class="tabular-nums">
-                    Lun a Vie: 09:00 a 19:00 hs<br />
-                    Sábados: 09:00 a 13:00 hs
-                  </dd>
-                </div>
-                <div class="branch-row">
-                  <dt>WhatsApp Sede</dt>
-                  <dd class="tabular-nums">+54 9 11 0000-0002</dd>
-                </div>
-              </dl>
-
-              <div class="branch-actions">
-                <a
-                  href="https://www.google.com/maps/search/?api=1&query=Av.+Brigadier+General+Juan+Manuel+de+Rosas+14820,+Gonzalez+Catan,+Buenos+Aires"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-outline-primary"
-                >
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path
-                      d="M12 21C15.5 17.4 19 14.18 19 10.2C19 6.22 15.87 3 12 3C8.13 3 5 6.22 5 10.2C5 14.18 8.5 17.4 12 21Z"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                    />
-                    <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8" />
-                  </svg>
-                  <span>Abrir en Google Maps</span>
-                </a>
-
-                <a
-                  href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20turno%20en%20la%20Sede%20Gonz%C3%A1lez%20Cat%C3%A1n."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-whatsapp"
-                >
-                  <span>Agendar en Catán</span>
-                </a>
-              </div>
-            </article>
-
-            <!-- Sede 3: Zapala (Neuquén) -->
-            <article class="branch-card">
-              <div class="branch-header">
-                <p class="branch-region">Patagonia · Neuquén</p>
-                <h3 class="branch-name">Sede Zapala</h3>
-              </div>
-
-              <dl class="branch-details">
-                <div class="branch-row">
-                  <dt>Dirección</dt>
-                  <dd>Av. San Martín 640, Zapala, Neuquén</dd>
-                </div>
-                <div class="branch-row">
-                  <dt>Horarios</dt>
-                  <dd class="tabular-nums">
-                    Lun a Vie: 09:00 a 18:30 hs<br />
-                    Sábados: 09:30 a 13:00 hs
-                  </dd>
-                </div>
-                <div class="branch-row">
-                  <dt>WhatsApp Sede</dt>
-                  <dd class="tabular-nums">+54 9 2942 00-0003</dd>
-                </div>
-              </dl>
-
-              <div class="branch-actions">
-                <a
-                  href="https://www.google.com/maps/search/?api=1&query=Av.+San+Martin+640,+Zapala,+Neuquen"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-outline-primary"
-                >
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path
-                      d="M12 21C15.5 17.4 19 14.18 19 10.2C19 6.22 15.87 3 12 3C8.13 3 5 6.22 5 10.2C5 14.18 8.5 17.4 12 21Z"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                    />
-                    <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8" />
-                  </svg>
-                  <span>Abrir en Google Maps</span>
-                </a>
-
-                <a
-                  href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20turno%20en%20la%20Sede%20Zapala."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn-whatsapp"
-                >
-                  <span>Agendar en Zapala</span>
-                </a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ====================================================================
-           6. CONTACTO Y SOLICITUD DE EVALUACIÓN (Alta Conversión)
-           ==================================================================== -->
-      <section class="section contact-section" id="contacto" aria-labelledby="contacto-title">
-        <div class="container contact-layout">
-          <div class="contact-copy">
-            <p class="section-kicker">Turnos y Consultas</p>
-            <h2 id="contacto-title" class="section-title">
-              Da el primer paso hacia una sonrisa sana y sin dolor
-            </h2>
-            <p class="section-lead">
-              Completá tus datos para pre-cargar tu solicitud y coordinar día y horario directamente con nuestra recepción por WhatsApp en minutos.
-            </p>
-            <ul class="contact-highlights">
-              <li>Evaluación diagnóstica completa y plan de tratamiento claro</li>
-              <li>Urgencias odontológicas con prioridad en el día</li>
-              <li>Facilidades de pago y seguimiento cercano post-atención</li>
-            </ul>
-          </div>
-
-          <form class="contact-form" id="appointment-form" novalidate>
-            <div class="form-grid">
-              <div class="form-field">
-                <label for="patient-name">Nombre y Apellido</label>
-                <input
-                  type="text"
-                  id="patient-name"
-                  name="name"
-                  autocomplete="name"
-                  placeholder="Ej. María Laura Gómez"
-                  required
-                />
-                <span class="field-error" id="error-name" aria-live="polite"></span>
-              </div>
-
-              <div class="form-field">
-                <label for="patient-phone">Teléfono / WhatsApp</label>
-                <input
-                  type="tel"
-                  id="patient-phone"
-                  name="phone"
-                  autocomplete="tel"
-                  placeholder="Ej. 11 5555 1234"
-                  required
-                />
-                <span class="field-error" id="error-phone" aria-live="polite"></span>
-              </div>
-
-              <div class="form-field">
-                <label for="patient-branch">Sede de preferencia</label>
-                <select id="patient-branch" name="branch" required>
-                  <option value="">Seleccionar sede...</option>
-                  <option value="Hurlingham">Sede Hurlingham</option>
-                  <option value="González Catán">Sede González Catán</option>
-                  <option value="Zapala">Sede Zapala (Neuquén)</option>
-                </select>
-                <span class="field-error" id="error-branch" aria-live="polite"></span>
-              </div>
-
-              <div class="form-field">
-                <label for="patient-service">Tratamiento de interés</label>
-                <select id="patient-service" name="service" required>
-                  <option value="">Seleccionar tratamiento...</option>
-                  <option value="Evaluación general">Evaluación general</option>
-                  <option value="Blanqueamiento dental">Blanqueamiento dental</option>
-                  <option value="Implantes">Implantes</option>
-                  <option value="Ortodoncia">Ortodoncia</option>
-                  <option value="Odontopediatría">Odontopediatría</option>
-                  <option value="Ortopedia maxilar">Ortopedia maxilar</option>
-                  <option value="Endodoncia">Endodoncia</option>
-                  <option value="Periodoncia">Periodoncia</option>
-                  <option value="Restauraciones">Restauraciones</option>
-                </select>
-                <span class="field-error" id="error-service" aria-live="polite"></span>
-              </div>
-            </div>
-
-            <button type="submit" class="btn btn-whatsapp btn-lg form-submit">
-              Solicitar Turno por WhatsApp
-            </button>
-
-            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <!-- ======================================================================
-         FOOTER SOBRIO Y ACCESIBLE
-         ====================================================================== -->
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-brand">
-          <span class="footer-logo">Odonto Oeste</span>
-          <p class="footer-tagline">
-            Centro odontológico integral · Hurlingham · González Catán · Zapala
+    <section class="section team-section" id="equipo" aria-labelledby="equipo-title">
+      <div class="container">
+        <div class="section-header section-header-centered">
+          <p class="section-kicker">Dirección Clínica</p>
+          <h2 id="equipo-title" class="section-title">
+            Profesionales dedicados a tu tranquilidad
+          </h2>
+          <p class="section-lead">
+            Atención personalizada realizada directamente por especialistas con formación continua y trato humano.
           </p>
         </div>
 
-        <nav class="footer-nav" aria-label="Navegación pie de página">
-          <a href="#servicios">Servicios</a>
-          <a href="#equipo">Equipo</a>
-          <a href="#sedes">Sedes</a>
-          <a href="#contacto">Contacto</a>
-        </nav>
+        <div class="team-grid">
+          <!-- Dr. Andrés Bonaro -->
+          <article class="team-card">
+            <div class="team-avatar-wrap">
+              <div class="team-avatar-fallback" aria-hidden="true">AB</div>
+              <img src="/src/assets/images/dr_andres_bonaro_1796591718653.webp"
+                alt="Dr. Andrés Bonaro, especialista en Implantología y Rehabilitación Oral en Odonto Oeste"
+                class="team-avatar" loading="lazy" referrerpolicy="no-referrer" />
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">Dr. Andrés Bonaro</h3>
+              <p class="team-role">
+                Implantología Oral <span aria-hidden="true">·</span> Rehabilitación y Endodoncia
+              </p>
+              <p class="team-bio">
+                Especialista en cirugía guiada, implantes dentales y rehabilitación funcional sin dolor. Coordina los
+                casos complejos de alta precisión en Zona Oeste.
+              </p>
+              <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20con%20el%20Dr.%20Andr%C3%A9s%20Bonaro."
+                target="_blank" rel="noopener noreferrer" class="team-cta">
+                Solicitar evaluación con el Dr. Bonaro <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
 
-        <p class="footer-copy">
-          © <span id="current-year">2026</span> Odonto Oeste. Todos los derechos reservados.
+          <!-- Dra. Andrea Marquina -->
+          <article class="team-card">
+            <div class="team-avatar-wrap">
+              <div class="team-avatar-fallback" aria-hidden="true">AM</div>
+              <img src="/src/assets/images/dra_andrea_marquina_1796591719136.webp"
+                alt="Dra. Andrea Marquina, especialista en Ortodoncia, Ortopedia Maxilar y Odontopediatría"
+                class="team-avatar" loading="lazy" referrerpolicy="no-referrer" />
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">Dra. Andrea Marquina</h3>
+              <p class="team-role">
+                Ortodoncia <span aria-hidden="true">·</span> Ortopedia Maxilar <span aria-hidden="true">·</span>
+                Odontopediatría
+              </p>
+              <p class="team-bio">
+                Dedicada al diseño de sonrisas armónicas y acompañamiento integral de niños, adolescentes y adultos con
+                foco en estética dental y prevención.
+              </p>
+              <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20con%20la%20Dra.%20Andrea%20Marquina."
+                target="_blank" rel="noopener noreferrer" class="team-cta">
+                Solicitar evaluación con la Dra. Marquina <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+           5. SECCIÓN DE SEDES / LOCALES MULTISEDE
+           ==================================================================== -->
+    <section class="section branches-section" id="sedes" aria-labelledby="sedes-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Nuestras Sedes</p>
+          <h2 id="sedes-title" class="section-title">
+            Tres consultorios equipados cerca tuyo
+          </h2>
+          <p class="section-lead">
+            Elegí la sucursal más cómoda para tu atención, consultá los horarios vigentes y abrí la ubicación exacta en
+            Google Maps.
+          </p>
+        </div>
+
+        <div class="branches-grid">
+          <!-- Sede 1: Hurlingham -->
+          <article class="branch-card">
+            <div class="branch-header">
+              <p class="branch-region">Zona Oeste · Buenos Aires</p>
+              <h3 class="branch-name">Sede Hurlingham</h3>
+            </div>
+
+            <dl class="branch-details">
+              <div class="branch-row">
+                <dt>Dirección</dt>
+                <dd>Av. Gobernador Vergara 2450, Hurlingham</dd>
+              </div>
+              <div class="branch-row">
+                <dt>Horarios</dt>
+                <dd class="tabular-nums">
+                  Lun a Vie: 09:00 a 19:30 hs<br />
+                  Sábados: 09:00 a 13:00 hs
+                </dd>
+              </div>
+              <div class="branch-row">
+                <dt>WhatsApp Sede</dt>
+                <dd class="tabular-nums">+54 9 11 0000-0001</dd>
+              </div>
+            </dl>
+
+            <div class="branch-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=Av.+Gobernador+Vergara+2450,+Hurlingham,+Buenos+Aires"
+                target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M12 21C15.5 17.4 19 14.18 19 10.2C19 6.22 15.87 3 12 3C8.13 3 5 6.22 5 10.2C5 14.18 8.5 17.4 12 21Z"
+                    stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+                <span>Abrir en Google Maps</span>
+              </a>
+
+              <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20turno%20en%20la%20Sede%20Hurlingham."
+                target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                <span>Agendar en Hurlingham</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Sede 2: González Catán -->
+          <article class="branch-card">
+            <div class="branch-header">
+              <p class="branch-region">Zona Oeste · Buenos Aires</p>
+              <h3 class="branch-name">Sede González Catán</h3>
+            </div>
+
+            <dl class="branch-details">
+              <div class="branch-row">
+                <dt>Dirección</dt>
+                <dd>Av. Brig. Gral. J. M. de Rosas 14820, González Catán</dd>
+              </div>
+              <div class="branch-row">
+                <dt>Horarios</dt>
+                <dd class="tabular-nums">
+                  Lun a Vie: 09:00 a 19:00 hs<br />
+                  Sábados: 09:00 a 13:00 hs
+                </dd>
+              </div>
+              <div class="branch-row">
+                <dt>WhatsApp Sede</dt>
+                <dd class="tabular-nums">+54 9 11 0000-0002</dd>
+              </div>
+            </dl>
+
+            <div class="branch-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=Av.+Brigadier+General+Juan+Manuel+de+Rosas+14820,+Gonzalez+Catan,+Buenos+Aires"
+                target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M12 21C15.5 17.4 19 14.18 19 10.2C19 6.22 15.87 3 12 3C8.13 3 5 6.22 5 10.2C5 14.18 8.5 17.4 12 21Z"
+                    stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+                <span>Abrir en Google Maps</span>
+              </a>
+
+              <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20turno%20en%20la%20Sede%20Gonz%C3%A1lez%20Cat%C3%A1n."
+                target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                <span>Agendar en Catán</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Sede 3: Zapala (Neuquén) -->
+          <article class="branch-card">
+            <div class="branch-header">
+              <p class="branch-region">Patagonia · Neuquén</p>
+              <h3 class="branch-name">Sede Zapala</h3>
+            </div>
+
+            <dl class="branch-details">
+              <div class="branch-row">
+                <dt>Dirección</dt>
+                <dd>Av. San Martín 640, Zapala, Neuquén</dd>
+              </div>
+              <div class="branch-row">
+                <dt>Horarios</dt>
+                <dd class="tabular-nums">
+                  Lun a Vie: 09:00 a 18:30 hs<br />
+                  Sábados: 09:30 a 13:00 hs
+                </dd>
+              </div>
+              <div class="branch-row">
+                <dt>WhatsApp Sede</dt>
+                <dd class="tabular-nums">+54 9 2942 00-0003</dd>
+              </div>
+            </dl>
+
+            <div class="branch-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=Av.+San+Martin+640,+Zapala,+Neuquen"
+                target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M12 21C15.5 17.4 19 14.18 19 10.2C19 6.22 15.87 3 12 3C8.13 3 5 6.22 5 10.2C5 14.18 8.5 17.4 12 21Z"
+                    stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+                <span>Abrir en Google Maps</span>
+              </a>
+
+              <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quiero%20agendar%20turno%20en%20la%20Sede%20Zapala."
+                target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                <span>Agendar en Zapala</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+           6. CONTACTO Y SOLICITUD DE EVALUACIÓN (Alta Conversión)
+           ==================================================================== -->
+    <section class="section contact-section" id="contacto" aria-labelledby="contacto-title">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="section-kicker">Turnos y Consultas</p>
+          <h2 id="contacto-title" class="section-title">
+            Da el primer paso hacia una sonrisa sana y sin dolor
+          </h2>
+          <p class="section-lead">
+            Completá tus datos para pre-cargar tu solicitud y coordinar día y horario directamente con nuestra recepción
+            por WhatsApp en minutos.
+          </p>
+          <ul class="contact-highlights">
+            <li>Evaluación diagnóstica completa y plan de tratamiento claro</li>
+            <li>Urgencias odontológicas con prioridad en el día</li>
+            <li>Facilidades de pago y seguimiento cercano post-atención</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="appointment-form" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="patient-name">Nombre y Apellido</label>
+              <input type="text" id="patient-name" name="name" autocomplete="name" placeholder="Ej. María Laura Gómez"
+                required />
+              <span class="field-error" id="error-name" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="patient-phone">Teléfono / WhatsApp</label>
+              <input type="tel" id="patient-phone" name="phone" autocomplete="tel" placeholder="Ej. 11 5555 1234"
+                required />
+              <span class="field-error" id="error-phone" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="patient-branch">Sede de preferencia</label>
+              <select id="patient-branch" name="branch" required>
+                <option value="">Seleccionar sede...</option>
+                <option value="Hurlingham">Sede Hurlingham</option>
+                <option value="González Catán">Sede González Catán</option>
+                <option value="Zapala">Sede Zapala (Neuquén)</option>
+              </select>
+              <span class="field-error" id="error-branch" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="patient-service">Tratamiento de interés</label>
+              <select id="patient-service" name="service" required>
+                <option value="">Seleccionar tratamiento...</option>
+                <option value="Evaluación general">Evaluación general</option>
+                <option value="Blanqueamiento dental">Blanqueamiento dental</option>
+                <option value="Implantes">Implantes</option>
+                <option value="Ortodoncia">Ortodoncia</option>
+                <option value="Odontopediatría">Odontopediatría</option>
+                <option value="Ortopedia maxilar">Ortopedia maxilar</option>
+                <option value="Endodoncia">Endodoncia</option>
+                <option value="Periodoncia">Periodoncia</option>
+                <option value="Restauraciones">Restauraciones</option>
+              </select>
+              <span class="field-error" id="error-service" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-whatsapp btn-lg form-submit">
+            Solicitar Turno por WhatsApp
+          </button>
+
+          <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+         FOOTER SOBRIO Y ACCESIBLE
+         ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Odonto Oeste</span>
+        <p class="footer-tagline">
+          Centro odontológico integral · Hurlingham · González Catán · Zapala
         </p>
       </div>
-    </footer>
 
-    <!-- ======================================================================
+      <nav class="footer-nav" aria-label="Navegación pie de página">
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#sedes">Sedes</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <p class="footer-copy">
+        © <span id="current-year">2026</span> Odonto Oeste. Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
          BOTÓN FLOTANTE PERMANENTE DE WHATSAPP + SELECTOR RÁPIDO DE SEDE
          ====================================================================== -->
-    <div class="whatsapp-widget" id="whatsapp-widget">
-      <div class="whatsapp-popover" id="whatsapp-popover" hidden role="dialog" aria-label="Elegir sede para escribir por WhatsApp">
-        <div class="whatsapp-popover-header">
-          <p class="whatsapp-popover-title">Escribinos por WhatsApp</p>
-          <button
-            type="button"
-            class="whatsapp-popover-close"
-            id="whatsapp-popover-close"
-            aria-label="Cerrar selector de sede"
-          >
-            ×
-          </button>
-        </div>
-        <p class="whatsapp-popover-subtitle">Elegí la sede más cercana para coordinar tu turno:</p>
-        <div class="whatsapp-popover-links">
-          <a
-            href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quisiera%20coordinar%20un%20turno%20en%20Hurlingham."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="whatsapp-branch-link"
-          >
-            <span>Sede Hurlingham</span>
-            <span aria-hidden="true">→</span>
-          </a>
-          <a
-            href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quisiera%20coordinar%20un%20turno%20en%20Gonz%C3%A1lez%20Cat%C3%A1n."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="whatsapp-branch-link"
-          >
-            <span>Sede González Catán</span>
-            <span aria-hidden="true">→</span>
-          </a>
-          <a
-            href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quisiera%20coordinar%20un%20turno%20en%20Zapala."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="whatsapp-branch-link"
-          >
-            <span>Sede Zapala (Neuquén)</span>
-            <span aria-hidden="true">→</span>
-          </a>
-        </div>
+  <div class="whatsapp-widget" id="whatsapp-widget">
+    <div class="whatsapp-popover" id="whatsapp-popover" hidden role="dialog"
+      aria-label="Elegir sede para escribir por WhatsApp">
+      <div class="whatsapp-popover-header">
+        <p class="whatsapp-popover-title">Escribinos por WhatsApp</p>
+        <button type="button" class="whatsapp-popover-close" id="whatsapp-popover-close"
+          aria-label="Cerrar selector de sede">
+          ×
+        </button>
       </div>
-
-      <button
-        type="button"
-        class="whatsapp-fab"
-        id="whatsapp-fab"
-        aria-expanded="false"
-        aria-controls="whatsapp-popover"
-        aria-label="Agendar turno por WhatsApp"
-      >
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path
-            d="M20.5 11.5C20.5 16.47 16.47 20.5 11.5 20.5C9.88 20.5 8.36 20.07 7.05 19.32L3.5 20.5L4.7 17.07C3.83 15.71 3.33 14.1 3.33 12.37C3.33 7.4 7.36 3.37 12.33 3.37C17.02 3.37 20.5 6.96 20.5 11.5Z"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linejoin="round"
-          />
-          <path
-            d="M9.5 9.2C9.3 8.8 9.1 8.8 8.9 8.8C8.7 8.8 8.4 8.9 8.2 9.2C8 9.5 7.5 10 7.5 11C7.5 12 8.2 13 8.3 13.1C8.4 13.3 9.7 15.3 11.8 16.1C13.5 16.8 13.9 16.7 14.3 16.6C14.7 16.5 15.5 16.1 15.7 15.5C15.9 15 15.9 14.6 15.8 14.5C15.7 14.4 15.5 14.3 15.2 14.1C14.9 13.9 13.9 13.5 13.7 13.4C13.5 13.3 13.3 13.3 13.2 13.5C13 13.8 12.7 14.2 12.5 14.3C12.4 14.5 12.2 14.5 12 14.4C11.7 14.2 10.9 14 10 13.1C9.3 12.5 8.9 11.7 8.8 11.4C8.7 11.2 8.8 11 8.9 10.9C9 10.8 9.2 10.5 9.3 10.4C9.4 10.2 9.5 10.1 9.5 9.9C9.6 9.8 9.6 9.5 9.5 9.2Z"
-            fill="currentColor"
-          />
-        </svg>
-        <span class="whatsapp-fab-label">WhatsApp</span>
-      </button>
+      <p class="whatsapp-popover-subtitle">Elegí la sede más cercana para coordinar tu turno:</p>
+      <div class="whatsapp-popover-links">
+        <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quisiera%20coordinar%20un%20turno%20en%20Hurlingham."
+          target="_blank" rel="noopener noreferrer" class="whatsapp-branch-link">
+          <span>Sede Hurlingham</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quisiera%20coordinar%20un%20turno%20en%20Gonz%C3%A1lez%20Cat%C3%A1n."
+          target="_blank" rel="noopener noreferrer" class="whatsapp-branch-link">
+          <span>Sede González Catán</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a href="https://wa.me/5491100000000?text=Hola%20Odonto%20Oeste%2C%20quisiera%20coordinar%20un%20turno%20en%20Zapala."
+          target="_blank" rel="noopener noreferrer" class="whatsapp-branch-link">
+          <span>Sede Zapala (Neuquén)</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
     </div>
 
-    <!-- Script de interactividad en JavaScript vainilla -->
-    <script type="module" src="/src/app.js"></script>
-  </body>
+    <button type="button" class="whatsapp-fab" id="whatsapp-fab" aria-expanded="false" aria-controls="whatsapp-popover"
+      aria-label="Agendar turno por WhatsApp">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M20.5 11.5C20.5 16.47 16.47 20.5 11.5 20.5C9.88 20.5 8.36 20.07 7.05 19.32L3.5 20.5L4.7 17.07C3.83 15.71 3.33 14.1 3.33 12.37C3.33 7.4 7.36 3.37 12.33 3.37C17.02 3.37 20.5 6.96 20.5 11.5Z"
+          stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+        <path
+          d="M9.5 9.2C9.3 8.8 9.1 8.8 8.9 8.8C8.7 8.8 8.4 8.9 8.2 9.2C8 9.5 7.5 10 7.5 11C7.5 12 8.2 13 8.3 13.1C8.4 13.3 9.7 15.3 11.8 16.1C13.5 16.8 13.9 16.7 14.3 16.6C14.7 16.5 15.5 16.1 15.7 15.5C15.9 15 15.9 14.6 15.8 14.5C15.7 14.4 15.5 14.3 15.2 14.1C14.9 13.9 13.9 13.5 13.7 13.4C13.5 13.3 13.3 13.3 13.2 13.5C13 13.8 12.7 14.2 12.5 14.3C12.4 14.5 12.2 14.5 12 14.4C11.7 14.2 10.9 14 10 13.1C9.3 12.5 8.9 11.7 8.8 11.4C8.7 11.2 8.8 11 8.9 10.9C9 10.8 9.2 10.5 9.3 10.4C9.4 10.2 9.5 10.1 9.5 9.9C9.6 9.8 9.6 9.5 9.5 9.2Z"
+          fill="currentColor" />
+      </svg>
+      <span class="whatsapp-fab-label">WhatsApp</span>
+    </button>
+  </div>
+
+  <!-- Script de interactividad en JavaScript vainilla -->
+  <script type="module" src="/src/app.js"></script>
+</body>
+
 </html>
