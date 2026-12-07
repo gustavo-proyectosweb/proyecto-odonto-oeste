@@ -1,20 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Odonto Oeste — Landing Page Oficial
 
-# Run and deploy your AI Studio app
+Landing page moderna, ultrarrápida y orientada a la conversión de pacientes para el centro odontológico multisede **Odonto Oeste** (con sucursales en Hurlingham, González Catán y Zapala).
 
-This contains everything you need to run your app locally.
+## 🚀 Características Principales
+* **Diseño Responsive (Mobile-First):** Adaptada a la perfección para celulares, tablets y escritorios.
+* **Optimización de Rendimiento (LCP):** Imágenes optimizadas en formato WebP con precarga de alta prioridad para garantizar una carga rápida en datos móviles.
+* **Conversión Directa:** Botones flotantes inteligentes y formularios integrados para agendamiento rápido de turnos vía WhatsApp por sede y especialidad.
+* **SEO Local y Accesibilidad:** Estructura semántica optimizada (`H1`-`H3`), metaetiquetas para redes sociales, datos estructurados y cumplimiento de estándares de accesibilidad WCAG AA.
 
-View your app in AI Studio: https://ai.studio/apps/fe4e84da-35d5-4788-99aa-4555dbb18d46
+## 🛠️ Tecnologías Utilizadas
+* **HTML5** (Estructura semántica)
+* **CSS3** (Variables personalizadas, Flexbox y Grid)
+* **JavaScript** (Interactividad y gestión de formularios)
+* **Node.js & Express** (Servidor backend ligero para despliegue estático)
 
-## Run Locally
+## 📦 Instalación y Ejecución Local
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Clona este repositorio o descarga los archivos del proyecto.
+2. Asegúrate de tener instalado **Node.js** en tu equipo.
+3. Instala las dependencias necesarias ejecutando en tu terminal:
+   ```bash
+   npm install
