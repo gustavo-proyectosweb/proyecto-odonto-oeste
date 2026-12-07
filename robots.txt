@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Opcional: Declarar la ubicación del sitemap (si lo tenés creado)
+# Sitemap: https://odontooeste.netlify.app/sitemap.xml
